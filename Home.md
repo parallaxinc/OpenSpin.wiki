@@ -31,9 +31,9 @@ Binary Downloads
 Thanks
 ------
 
-Thanks to Steve Denson, for the Makefile and testing on linux!
-Thanks to David Betz for testing on Mac OSX.
-Thanks to Eric Smith for providing the code and helping with integrating the preprocessor.
+* Thanks to Steve Denson, for the Makefile and testing on linux!
+* Thanks to David Betz for testing on Mac OSX.
+* Thanks to Eric Smith for providing the code and helping with integrating the preprocessor.
 
   [preprocessor]: Preprocessor "wikilink"
   [command line options]: CommandLine "wikilink"
