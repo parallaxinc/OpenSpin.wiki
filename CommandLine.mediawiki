@@ -24,11 +24,11 @@
 |-
 | -v || Verbose mode. Output extra info.
 |-
-| -p || Disable the [Preprocessor preprocessor].
+| -p || Disable the [[Preprocessor|preprocessor]].
 |-
-| -a || Use alternative [Preprocessor preprocessor] rules.
+| -a || Use alternative [[Preprocessor|preprocessor]] rules.
 |-
-| -D < define > || Add a define to the [Preprocessor preprocessor].
+| -D < define > || Add a define to the [[Preprocessor|preprocessor]].
 |-
 | -M < size > || Set size of eeprom (up to 16777216 bytes).
 |}
