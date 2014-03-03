@@ -18,5 +18,6 @@ Command Line Options
 |-a|Use alternative [preprocessor][] rules.|
 |-D \< define \>|Add a define to the [preprocessor][].|
 |-M \< size \>|Set size of eeprom (up to 16777216 bytes).|
+|-s|Dump PUB & CON symbol information for top object.|
 
   [preprocessor]: Preprocessor "wikilink"
