@@ -19,5 +19,6 @@ Command Line Options
 |-D \< define \>|Add a define to the [preprocessor][].|
 |-M \< size \>|Set size of eeprom (up to 16777216 bytes).|
 |-s|Dump PUB & CON symbol information for top object.|
+|-u|Enable Unused Method Elimination.|
 
   [preprocessor]: Preprocessor "wikilink"
