@@ -13,7 +13,7 @@ Supported Commands
 * #else / #elseifdef FOO / #elseifndef FOO
 * #endif
 * #error message
-* #warn message
+* #warning message
 * #include “file”
 
 Alternative Preprocessor Mode
