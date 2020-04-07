@@ -14,6 +14,7 @@ Supported Commands
 * #endif
 * #error message
 * #warning message
+* #info message
 * #include “file”
 
 Alternative Preprocessor Mode
